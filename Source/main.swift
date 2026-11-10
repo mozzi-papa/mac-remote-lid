@@ -567,6 +567,7 @@ class StatusDotView: NSView {
 
 let remoteLoginSettingsURL = URL(string: "x-apple.systempreferences:com.apple.Sharing-Settings.extension?Services_RemoteLogin")!
 let sharingSettingsURL = URL(string: "x-apple.systempreferences:com.apple.preferences.sharing")!
+let gitPageURL = URL(string: "https://mozzi-papa.github.io/mac-remote-lid/")!
 
 func menuIcon(active: Bool?) -> NSImage {
     let image = NSImage(size: NSSize(width: 22, height: 20), flipped: false) { _ in
@@ -1388,11 +1389,16 @@ class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
 • 강제 종료 시 앱을 다시 열어 '이전 설정 복원'을 눌러 주세요.
 
 수동 긴급 해제: sudo pmset -a disablesleep 0
+웹페이지: \(gitPageURL.absoluteString)
 개인용 로컬 서명 빌드 (Apple 공증 없음)
 """
         alert.addButton(withTitle: "확인")
+        alert.addButton(withTitle: "GitHub Pages 열기")
+        menu.cancelTracking()
         NSApp.activate(ignoringOtherApps: true)
-        alert.runModal()
+        if alert.runModal() == .alertSecondButtonReturn {
+            NSWorkspace.shared.open(gitPageURL)
+        }
     }
 
     @objc func quit() { NSApp.terminate(nil) }
@@ -1511,6 +1517,7 @@ func selfTest() throws {
     }
     precondition(remoteLoginSettingsURL.scheme == "x-apple.systempreferences")
     precondition(remoteLoginSettingsURL.query == "Services_RemoteLogin")
+    precondition(gitPageURL.absoluteString == "https://mozzi-papa.github.io/mac-remote-lid/")
     precondition(rootBoolean("SleepDisabled", in: " \"SleepDisabled\" = No") == false)
     precondition(rootBoolean("SleepDisabled", in: " \"SleepDisabled\" = Yes") == true)
     precondition(rootBoolean("SleepDisabled", in: " \"SleepDisabled\" = unknown") == nil)

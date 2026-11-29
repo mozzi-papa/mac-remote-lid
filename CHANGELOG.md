@@ -22,7 +22,7 @@
 
 ## 1.1.7 — 2026-11-05
 
-기준: `v1.1.6`의 `1308e0b`부터 `v1.1.7`의 `3d551d8`까지입니다.
+기준: `v1.1.6`의 `e595f00`부터 `v1.1.7`의 `100886b`까지입니다.
 
 - 화면 자동 꺼짐 진단의 단정적 문구를 수정하고 마지막 조회 시각을 추가했습니다.
 - 터미널 설치의 강제 종료를 제거하고 체크섬·번들 검증과 백업·교체·실패 복구를 보강했습니다.
@@ -38,7 +38,7 @@
 - 브랜드 A안 앱 아이콘과 사용 안내 알림창 가독성을 개선했습니다.
 - 다운로드 페이지의 브랜드 디자인과 참조 아이콘을 반영했습니다.
 
-[릴리스](https://github.com/mozzi-papa/mac-remote-lid/releases/tag/v1.1.6) · [기준 커밋 1308e0b](https://github.com/mozzi-papa/mac-remote-lid/commit/1308e0bf571d16a99bd64d6b1ebad2a1560703a9) · [이전 버전과 비교](https://github.com/mozzi-papa/mac-remote-lid/compare/v1.1.5...v1.1.6)
+[릴리스](https://github.com/mozzi-papa/mac-remote-lid/releases/tag/v1.1.6) · [기준 커밋 e595f00](https://github.com/mozzi-papa/mac-remote-lid/commit/e595f0059cc9d05a5d9268b62eaa7e7971c42c02) · [이전 버전과 비교](https://github.com/mozzi-papa/mac-remote-lid/compare/v1.1.5...v1.1.6)
 
 ## 1.1.5 — 2026-11-03
 
@@ -46,7 +46,7 @@
 - 시스템의 일시적인 화면 끄기 지연 요청을 일반 앱 요청과 구분해 처리했습니다.
 - 상태 갱신 시 한 시간 간격으로 업데이트를 확인하도록 연결했습니다.
 
-[릴리스](https://github.com/mozzi-papa/mac-remote-lid/releases/tag/v1.1.5) · [기준 커밋 e3880f4](https://github.com/mozzi-papa/mac-remote-lid/commit/e3880f480b0683f99749e282be51de2ec050125d) · [이전 버전과 비교](https://github.com/mozzi-papa/mac-remote-lid/compare/v1.1.4...v1.1.5)
+[릴리스](https://github.com/mozzi-papa/mac-remote-lid/releases/tag/v1.1.5) · [기준 커밋 45ebf21](https://github.com/mozzi-papa/mac-remote-lid/commit/45ebf2151ce1148e206905564fa29540f39e1436) · [이전 버전과 비교](https://github.com/mozzi-papa/mac-remote-lid/compare/v1.1.4...v1.1.5)
 
 ## 1.1.4 — 2026-11-03
 
@@ -54,7 +54,7 @@
 - 상세 정보 스크롤 영역의 테두리와 배경을 개선했습니다.
 - SSH 접속 명령어 복사 버튼과 메뉴를 추가했습니다.
 
-[릴리스](https://github.com/mozzi-papa/mac-remote-lid/releases/tag/v1.1.4) · [기준 커밋 8551f9a](https://github.com/mozzi-papa/mac-remote-lid/commit/8551f9a8a16f3a3dd7182bb28468af952bb39a3b) · [이전 버전과 비교](https://github.com/mozzi-papa/mac-remote-lid/compare/v1.1.3...v1.1.4)
+[릴리스](https://github.com/mozzi-papa/mac-remote-lid/releases/tag/v1.1.4) · [기준 커밋 d69d66e](https://github.com/mozzi-papa/mac-remote-lid/commit/d69d66eccbe8ed79013a9897011e2eee35a29f16) · [이전 버전과 비교](https://github.com/mozzi-papa/mac-remote-lid/compare/v1.1.3...v1.1.4)
 
 ## 1.1.3 — 2026-11-02
 
@@ -62,7 +62,7 @@
 - 원격 모드가 켜진 상태에서 업데이트 전 복원이 막히는 문제를 수정했습니다.
 - 인앱 업데이트에 ZIP 체크섬·번들 검증, 기존 앱 백업과 교체 실패 복구를 추가했습니다.
 
-[릴리스](https://github.com/mozzi-papa/mac-remote-lid/releases/tag/v1.1.3) · [기준 커밋 36ced03](https://github.com/mozzi-papa/mac-remote-lid/commit/36ced039607e013b78c9a070534094f02d19400f) · [이전 버전과 비교](https://github.com/mozzi-papa/mac-remote-lid/compare/v1.1.2...v1.1.3)
+[릴리스](https://github.com/mozzi-papa/mac-remote-lid/releases/tag/v1.1.3) · [기준 커밋 0dea9f1](https://github.com/mozzi-papa/mac-remote-lid/commit/0dea9f193781cd707e195e1ac19a83f479911147) · [이전 버전과 비교](https://github.com/mozzi-papa/mac-remote-lid/compare/v1.1.2...v1.1.3)
 
 ## 1.1.2 — 2026-10-26
 
@@ -70,7 +70,7 @@
 - IOKit 전원 알림 이벤트 감지와 GitHub 릴리스 기반 인앱 업데이트를 추가했습니다.
 - 터미널 한 줄 설치 스크립트와 웹 설치 안내를 추가했습니다.
 
-[릴리스](https://github.com/mozzi-papa/mac-remote-lid/releases/tag/v1.1.2) · [기준 커밋 60d0651](https://github.com/mozzi-papa/mac-remote-lid/commit/60d065138e415b85bdf86889507e659e36347925) · [이전 버전과 비교](https://github.com/mozzi-papa/mac-remote-lid/compare/v1.1.1...v1.1.2)
+[릴리스](https://github.com/mozzi-papa/mac-remote-lid/releases/tag/v1.1.2) · [기준 커밋 b5839c6](https://github.com/mozzi-papa/mac-remote-lid/commit/b5839c63c6d485c7343b263ca0208080c890a9bd) · [이전 버전과 비교](https://github.com/mozzi-papa/mac-remote-lid/compare/v1.1.1...v1.1.2)
 
 ## 1.1.1 — 2026-10-26
 
@@ -78,7 +78,7 @@
 - SSH 접속 허용 설정으로 이동하는 메뉴와 최초 실행 차단 시 허용 안내를 추가했습니다.
 - 다운로드 페이지 게시 및 화면 구성을 개선했습니다.
 
-[릴리스](https://github.com/mozzi-papa/mac-remote-lid/releases/tag/v1.1.1) · [기준 커밋 39d1f76](https://github.com/mozzi-papa/mac-remote-lid/commit/39d1f76e84e1b8918a5d42209b79016cec1d2c59) · [이전 버전과 비교](https://github.com/mozzi-papa/mac-remote-lid/compare/v1.1.0...v1.1.1)
+[릴리스](https://github.com/mozzi-papa/mac-remote-lid/releases/tag/v1.1.1) · [기준 커밋 d589f74](https://github.com/mozzi-papa/mac-remote-lid/commit/d589f744f69df34a4d79e615d5857ea66c6decd8) · [이전 버전과 비교](https://github.com/mozzi-papa/mac-remote-lid/compare/v1.1.0...v1.1.1)
 
 ## 1.1.0 — 2026-10-26
 
@@ -86,4 +86,4 @@
 - MacBook 배터리 경고와 배터리가 없는 데스크톱 Mac 분기를 구현했습니다.
 - 인증 취소·부분 실패·손상된 복원 기록 처리와 다운로드 페이지를 제공했습니다.
 
-[릴리스](https://github.com/mozzi-papa/mac-remote-lid/releases/tag/v1.1.0) · [기준 커밋 6ca7c43](https://github.com/mozzi-papa/mac-remote-lid/commit/6ca7c437c3ac0f3349f7864980796998351ef576)
+[릴리스](https://github.com/mozzi-papa/mac-remote-lid/releases/tag/v1.1.0) · [기준 커밋 1a078d6](https://github.com/mozzi-papa/mac-remote-lid/commit/1a078d6114e2fd7ecffc77baa32b232ac6402cae)
